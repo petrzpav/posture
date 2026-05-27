@@ -1,0 +1,11 @@
+{
+  "name": "Posture Checker & Tracker",
+  "description": "Real-time AI posture checker that alerts you when you slouch, along with a dashboard to track improvements over time.",
+  "requestFramePermissions": [
+    "camera",
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
